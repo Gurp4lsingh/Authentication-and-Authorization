@@ -1,0 +1,16 @@
+[
+  {
+    "userId": "c00d8c91-91ae-4005-9ffd-b65d4d3aa27e",
+    "username": "alice",
+    "email": "alice@example.com",
+    "hashedPassword": "$2b$10$0LZAe6.2HUHbPW5Mh6fiVOjtbNKaGAAOTcvIoW7RSm3X5r5B41mfO",
+    "creationDate": "2026-03-18T23:57:25.269Z"
+  },
+  {
+    "userId": "2259ea4e-79d6-483a-b3a1-9cd4e569e937",
+    "username": "Gurpal",
+    "email": "gurpal@example.com",
+    "hashedPassword": "$2b$10$q.74LFoX2KTGHUuM1Xbk8OFSUgAHkO3DWVA5EFaPpvbCUqVXf1GXi",
+    "creationDate": "2026-03-19T00:16:06.407Z"
+  }
+]

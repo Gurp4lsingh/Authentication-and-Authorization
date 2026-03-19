@@ -1,0 +1,17 @@
+{
+  "name": "securedocs-backend",
+  "version": "1.0.0",
+  "description": "SecureDocs backend for Lab 7 authentication and authorization",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "cookie-parser": "^1.4.6",
+    "express": "^4.19.2",
+    "express-session": "^1.18.1",
+    "uuid": "^9.0.1"
+  }
+}
